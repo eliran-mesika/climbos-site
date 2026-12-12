@@ -1,61 +1,101 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ClimbOS</title>
-  <meta name="description" content="ClimbOS is an iPhone-first climbing companion for logging sessions, planning beta, and reviewing gym progress offline.">
-  <link rel="canonical" href="https://climbos.mesikalabs.com/">
-  <meta property="og:title" content="ClimbOS">
-  <meta property="og:description" content="An iPhone-first climbing companion for local session logging and beta planning.">
-  <meta property="og:url" content="https://climbos.mesikalabs.com/">
-  <meta property="og:image" content="https://climbos.mesikalabs.com/assets/app-icon.png">
-  <link rel="icon" href="/assets/app-icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/app-icon.png">
-  <link rel="stylesheet" href="/assets/site.css">
-</head>
-<body>
-  <main class="shell">
-    <nav class="nav" aria-label="Primary">
-      <a class="brand" href="/">
-        <img src="/assets/app-icon.png" alt="">
-        <span>ClimbOS</span>
-      </a>
-      <div class="links">
-        <a href="/support/">Support</a>
-        <a href="/privacy/">Privacy</a>
-        <a href="/terms/">Terms</a>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ClimbOS</title>
+    <meta
+      name="description"
+      content="ClimbOS is an iPhone-first climbing companion for logging sessions, planning beta, and reviewing gym progress offline."
+    />
+    <link rel="canonical" href="https://climbos.mesikalabs.com/" />
+    <meta property="og:title" content="ClimbOS" />
+    <meta
+      property="og:description"
+      content="An iPhone-first climbing companion for local session logging and beta planning."
+    />
+    <meta property="og:url" content="https://climbos.mesikalabs.com/" />
+    <meta property="og:image" content="https://climbos.mesikalabs.com/assets/app-icon.png" />
+    <link rel="icon" type="image/webp" href="/assets/showroom/icon.webp" />
+    <link rel="apple-touch-icon" href="/assets/app-icon.png" />
+    <link rel="alternate" hreflang="en" href="https://climbos.mesikalabs.com/" />
+    <link rel="alternate" hreflang="he" href="https://climbos.mesikalabs.com/he/" />
+    <link rel="alternate" hreflang="x-default" href="https://climbos.mesikalabs.com/" />
+    <link rel="stylesheet" href="/assets/showroom/app.css" />
+  </head>
+  <body class="climbos" id="top">
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="bound">
+      <a href="https://mesikalabs.com/" class="brand" dir="ltr"
+        ><svg viewBox="0 0 160 100" aria-hidden="true">
+          <path fill="currentColor" d="M0 43 47 3a3 3 0 0 1 4 0v58L3 99a2 2 0 0 1-3-2Z" />
+          <path fill="var(--ink)" d="m49 2 63 37v58a3 3 0 0 1-3 0L49 61Z" />
+          <path fill="currentColor" d="m111 39 46-37a2 2 0 0 1 3 2v57l-49 37Z" /></svg
+        >MesikaLabs</a
+      >
+      <nav aria-label="Main">
+        <a class="" href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
+      </nav>
+    </header>
+    <main id="content">
+      <div class="hero bound">
+        <div class="intro">
+          <p class="product">
+            <img src="/assets/showroom/icon.webp" alt="" width="48" height="48" /><bdi>ClimbOS</bdi>
+          </p>
+          <h1 id="hero-title">Remember <span>the crux.</span></h1>
+          <p class="lead">
+            Log a session, save a wall photo and note the move to try next time. Your climbing notes stay on your
+            iPhone.
+          </p>
+        </div>
+        <div class="wall">
+          <img width="540" height="520" src="/assets/showroom/wall.svg" alt="Illustration of a climbing route" />
+        </div>
+        <div class="convert">
+          <p class="platform">Climbing log for iPhone</p>
+          <div class="actions"><a class="cta" href="/support/">ClimbOS support</a></div>
+        </div>
       </div>
-    </nav>
-
-    <section class="hero">
-      <div>
-        <p class="eyebrow">iPhone climbing companion</p>
-        <h1>ClimbOS</h1>
-        <p class="lead">Log gym sessions, keep climbing notes local, and review beta suggestions without requiring an account or a backend connection.</p>
+      <section class="proof" id="guide">
+        <div class="bound">
+          <div class="heading">
+            <h2 id="screens-title">At the wall</h2>
+            <p>Keep a record of the moves that worked and the ones worth trying again.</p>
+          </div>
+        </div>
+      </section>
+      <section class="bound answers" id="faq">
+        <h2 id="capture-title">At the gym</h2>
+        <div id="capture">
+          <details id="setup">
+            <summary id="setup-title">What can I record?</summary>
+            <p id="setup-summary">Keep notes about your gym session, the wall and the sequence you want to try.</p>
+          </details>
+          <details id="features">
+            <summary id="features-title">Do I need a connection?</summary>
+            <p id="features-summary">
+              Your notes and wall photos stay on the device unless you choose to share them. Logging works offline
+              without an account.
+            </p>
+          </details>
+          <details id="privacy">
+            <summary id="privacy-title">What should I include in a support request?</summary>
+            <p id="privacy-summary">
+              Include the model of your iPhone, the iOS version and the steps that led to the issue.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="bound">
+        <bdi>ClimbOS</bdi><a dir="ltr" href="mailto:climbos@mesikalabs.com">climbos@mesikalabs.com</a>
+        <nav aria-label="Footer">
+          <a class="" href="/support/">Support</a><a class="" href="/privacy/">Privacy</a
+          ><a class="" href="/terms/">Terms</a>
+        </nav>
       </div>
-      <img class="hero-art" src="/assets/app-icon.png" alt="ClimbOS app icon">
-    </section>
-
-    <section class="band">
-      <div class="grid">
-        <article class="card">
-          <h2>Local by default</h2>
-          <p>Session notes, wall photos, and planning data stay on device unless you choose to share them outside the app.</p>
-        </article>
-        <article class="card">
-          <h2>Gym focused</h2>
-          <p>Large controls and simple flows are designed for chalky hands, quick logging, and offline gym use.</p>
-        </article>
-        <article class="card">
-          <h2>Support</h2>
-          <p>For help with ClimbOS, contact <a href="mailto:climbos@mesikalabs.com">climbos@mesikalabs.com</a>.</p>
-        </article>
-      </div>
-    </section>
-  </main>
-  <footer class="footer">
-    <div class="shell">© 2026 MesikaLabs. ClimbOS support: <a href="mailto:climbos@mesikalabs.com">climbos@mesikalabs.com</a>.</div>
-  </footer>
-</body>
+    </footer>
+  </body>
 </html>

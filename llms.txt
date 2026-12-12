@@ -4,6 +4,8 @@ ClimbOS is an iPhone-first climbing companion from MesikaLabs for local session 
 
 ## Key Pages
 
+- [Hebrew home](https://climbos.mesikalabs.com/he/)
+
 - [Home](https://climbos.mesikalabs.com/)
 - [Support](https://climbos.mesikalabs.com/support/)
 - [Privacy Policy](https://climbos.mesikalabs.com/privacy/)
