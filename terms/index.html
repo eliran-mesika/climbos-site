@@ -9,9 +9,11 @@
   <link rel="icon" href="/assets/app-icon.png" type="image/png">
   <link rel="apple-touch-icon" href="/assets/app-icon.png">
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/accessibility.css">
 </head>
 <body>
-  <main class="shell">
+  <a class="access-skip" href="#content">Skip to content</a>
+  <main id="content" tabindex="-1" class="shell">
     <nav class="nav" aria-label="Primary">
       <a class="brand" href="/"><img src="/assets/app-icon.png" alt=""><span>ClimbOS</span></a>
       <div class="links"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
@@ -28,6 +30,6 @@
       <p>Legal questions can be sent to <a href="mailto:legal@mesikalabs.com">legal@mesikalabs.com</a>.</p>
     </section>
   </main>
-  <footer class="footer"><div class="shell">© 2026 MesikaLabs.</div></footer>
+  <footer class="footer"><div class="shell">© 2026 MesikaLabs. <a class="access-link" href="/accessibility/">Accessibility statement</a></div></footer>
 </body>
 </html>
