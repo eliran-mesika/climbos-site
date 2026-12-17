@@ -80,25 +80,25 @@ a {
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: .08em;
-  font-size: 13px;
+  font-size: 0.8125rem;
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(44px, 8vw, 88px);
+  font-size: clamp(2.75rem, calc(8vw * var(--text-scale, 1)), 5.5rem);
   line-height: .95;
   letter-spacing: 0;
 }
 
 h2 {
   margin: 0 0 12px;
-  font-size: 28px;
+  font-size: 1.75rem;
   letter-spacing: 0;
 }
 
 h3 {
   margin: 0 0 8px;
-  font-size: 18px;
+  font-size: 1.125rem;
   letter-spacing: 0;
 }
 
@@ -106,7 +106,7 @@ h3 {
   max-width: 680px;
   margin: 20px 0 0;
   color: var(--muted);
-  font-size: 20px;
+  font-size: 1.25rem;
 }
 
 .hero-art {
@@ -137,7 +137,7 @@ h3 {
 
 .card h2 {
   margin: 0 0 8px;
-  font-size: 18px;
+  font-size: 1.125rem;
 }
 
 .card p,
@@ -155,7 +155,7 @@ h3 {
   border-top: 1px solid var(--line);
   padding: 22px 0 34px;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 0.875rem;
 }
 
 @media (max-width: 760px) {

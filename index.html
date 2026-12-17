@@ -21,8 +21,9 @@
     <link rel="alternate" hreflang="en" href="https://climbos.mesikalabs.com/" />
     <link rel="alternate" hreflang="he" href="https://climbos.mesikalabs.com/he/" />
     <link rel="alternate" hreflang="x-default" href="https://climbos.mesikalabs.com/" />
-    <link rel="stylesheet" href="/assets/showroom/app.css" />
-    <link rel="stylesheet" href="/assets/accessibility.css">
+    <link rel="stylesheet" href="/assets/showroom/app.css?v=3" />
+    <link rel="stylesheet" href="/assets/accessibility.css?v=3">
+    <script defer src="/assets/preferences.js"></script>
   </head>
   <body class="climbos" id="top">
     <a class="skip" href="#content">Skip to content</a>
@@ -36,6 +37,10 @@
       >
       <nav aria-label="Main">
         <a class="" href="/support/">Support</a><a class="locale" hreflang="he" lang="he" href="/he/">עברית</a>
+        <button id="access-open" type="button" hidden aria-haspopup="dialog">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.8"/><circle cx="12" cy="6.2" r="1.4" fill="currentColor" stroke="none"/><path d="M6 9l6 1 6-1m-6 1v4m-3 4 3-4 3 4"/></svg>
+          Accessibility
+        </button>
       </nav>
     </header>
     <main id="content" tabindex="-1">
@@ -44,7 +49,7 @@
           <p class="product">
             <img src="/assets/showroom/icon.webp" alt="" width="48" height="48" /><bdi>ClimbOS</bdi>
           </p>
-          <h1 id="hero-title">Remember <span>the crux.</span></h1>
+          <h1 id="hero-title"><span class="spoken">Remember the crux.</span><span aria-hidden="true" class="visual">Remember <span>the crux.</span></span></h1>
           <p class="lead">
             Log a session, save a wall photo and note the move to try next time. Your climbing notes stay on your
             iPhone.
